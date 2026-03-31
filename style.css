@@ -1,0 +1,11 @@
+.list{
+    display: flex;
+    justify-content: space-around;
+}
+
+
+.item{
+    border: 1px solid;
+    height: 300px;
+    width: 150px;
+}
